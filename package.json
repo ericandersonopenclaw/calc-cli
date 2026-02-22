@@ -1,0 +1,12 @@
+{
+  "name": "calc-cli",
+  "version": "0.1.0",
+  "description": "Simple calculator CLI",
+  "bin": {
+    "calc": "./calc.js"
+  },
+  "main": "calc.js",
+  "keywords": ["calc", "calculator", "cli", "math"],
+  "author": "Eric Anderson 🦞",
+  "license": "MIT"
+}
